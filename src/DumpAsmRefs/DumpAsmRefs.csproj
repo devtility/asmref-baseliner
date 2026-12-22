@@ -34,7 +34,7 @@ This helps avoid accidental changes that can cause failures at runtime e.g.
 
     <MsExtCmdLinUtilsVersion>1.1.1</MsExtCmdLinUtilsVersion>
     <MsExtGlobbingVersion>1.1.1</MsExtGlobbingVersion>
-    <YamlDotNetVersion>8.1.0</YamlDotNetVersion>
+    <YamlDotNetVersion>18.1.2</YamlDotNetVersion>
   </PropertyGroup>
 
   <ItemGroup>
